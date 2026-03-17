@@ -1,22 +1,22 @@
-# Hello! I'm Hellen
+# 👋 Olá! Eu sou a Hellen
 
-Student interested in Computer Science / Software Engineering <br>
-Passionate about programming, technology, and open-source software <br>
+Estudante interessada em Ciência da Computação / Engenharia de Software <br>
+Apaixonada por programação, tecnologia e software de código aberto <br>
 
-Date of birth: November 19th, 2008.
-
----
-
-### Education
-
-**High School - 3rd Year (Currently Studying)**<br>
-Expected graduation: 2026 <br>
-Intermediate English <br>
-Completed Basic Adm Course (Word, Excel, PowerPoint)
+Data de nascimento: 19 de novembro de 2008
 
 ---
 
-### Technologies I'm learning
+### 🎓 Educação
+
+**Ensino Médio - 3º ano (Cursando atualmente)**<br>
+Previsão de conclusão: 2026 <br>
+Inglês intermediário <br>
+Curso básico de Administração concluído (Word, Excel, PowerPoint)
+
+---
+
+### 🚀 Tecnologias que estou aprendendo
 
 - Java
 - Python
@@ -25,27 +25,25 @@ Completed Basic Adm Course (Word, Excel, PowerPoint)
 
 ---
 
-### Little Projects
+### 💻 Pequenos Projetos
 
-**Student System in Java** <br>
-A simple project using classes and object-oriented programming concepts.
+**Sistema de Estudantes em Java** <br>
+Um projeto simples utilizando classes e conceitos de orientação a objetos.
 
-**Linux Scripts** <br>
-Small automation scripts and configuration tools for my Linux enviroment.
+**Scripts para Linux** <br>
+Pequenas automações e ferramentas de configuração para meu ambiente Linux.
 
-### Goals
+---
 
-- Study Computer Science in university
-- Become a Software Engineer
+### 🎯 Objetivos
 
-### Contact
+- Cursar Ciência da Computação na universidade
+- Me tornar uma Engenheira de Software
+
+---
+
+### 📫 Contato
 
 - GitHub: https://github.com/hellenabby
 - Email: hellenabbys2@gmail.com
 - Tel: (21) 96676-0344
-
-<!--
-## 📊 GitHub Statistics
-
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=YOURUSERNAME&show_icons=true&theme=tokyonight)
--->
